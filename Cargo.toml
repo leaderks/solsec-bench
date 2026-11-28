@@ -9,7 +9,7 @@ repository = "https://github.com/leaderks/solsec-bench"
 publish = false
 
 [workspace.dependencies]
-solana-program = "5.1"
+solana-program = "6.0"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
